@@ -1,0 +1,41 @@
+# Cadence Xcelium / Incisive simulation files
+xcelium.d/
+INCA_libs/
+xrun.log*
+xrun.history
+xrun.key
+*.shm/
+*.trn
+*.dsn
+*.vcd
+*.fsdb
+*.wlf
+waves.shm/
+cov_work/
+
+# Cadence Genus / RTL Compiler synthesis files
+genus.log*
+genus.cmd*
+rc.log*
+rc.cmd*
+fv/
+*.db
+*.svf
+
+# Optional: Xilinx Vivado (if you also simulate/implement there)
+*.jou
+*.log
+*.str
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# General temporary, OS, and editor files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
